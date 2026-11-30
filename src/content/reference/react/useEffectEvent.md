@@ -105,7 +105,11 @@ useEffect(() => {
 }, [roomId]);
 ```
 
+<<<<<<< HEAD
 `onConnected` は<CodeStep step={1}>エフェクトイベント</CodeStep>なので、`muted` と `onConnect` はエフェクトの依存値に含めません。
+=======
+Since `onConnected` is an <CodeStep step={1}>Effect Event</CodeStep>, `muted` and `onConnected` are not in the Effect dependencies.
+>>>>>>> 15653c0f9b95d6c4845e614e5bcc94c7ee2128f6
 
 <Pitfall>
 
