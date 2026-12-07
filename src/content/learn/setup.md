@@ -17,7 +17,11 @@ TypeScript は JavaScript のコードベースに型定義を追加する一般
 
 ## React Developer Tools {/*react-developer-tools*/}
 
+<<<<<<< HEAD
 React Developer Tools は React コンポーネントの調査を行い、props や state を編集し、パフォーマンスの問題を特定できるブラウザ拡張機能です。インストール方法は[こちら](learn/react-developer-tools)で確認できます。
+=======
+React Developer Tools is a browser extension that can inspect React components, edit props and state, and identify performance problems. Learn how to install it [here](/learn/react-developer-tools).
+>>>>>>> db4c455c987537e4f28a0ac10aa79f81e7756f05
 
 ## React Compiler {/*react-compiler*/}
 

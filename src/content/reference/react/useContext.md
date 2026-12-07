@@ -1366,7 +1366,11 @@ function MyApp() {
 
 `value` を指定し忘れた場合、それは `value={undefined}` を渡すのと同じです。
 
+<<<<<<< HEAD
 また、誤って props として違う名前を使っているのかもしれません：
+=======
+You may have also used a different prop name by mistake:
+>>>>>>> db4c455c987537e4f28a0ac10aa79f81e7756f05
 
 ```js {1,2}
 // 🚩 Doesn't work: prop should be called "value"
