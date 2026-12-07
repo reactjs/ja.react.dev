@@ -79,7 +79,11 @@ function Component({user}) {
 }
 ```
 
+<<<<<<< HEAD
 副作用によって React の state を外部の状態と同期する（またはその逆を行う）場合は、`useEffect` を使ってください。
+=======
+If the side effect synchronizes React state with some external state (or vice versa), use `useEffect`:
+>>>>>>> db4c455c987537e4f28a0ac10aa79f81e7756f05
 
 ```js
 // ✅ Good: Synchronization in useEffect
