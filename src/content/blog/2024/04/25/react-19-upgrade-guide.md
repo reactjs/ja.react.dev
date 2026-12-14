@@ -639,7 +639,11 @@ const ref = useRef<number>(null);
 ref.current = 1;
 ```
 
+<<<<<<< HEAD
 `MutableRef` は廃止され、`useRef` は常に単一の `RefObject` 型を返すようになりました。
+=======
+`MutableRefObject` is now deprecated in favor of a single `RefObject` type which `useRef` will always return:
+>>>>>>> 3d9862bce9612a3aefb110d6e1f623e907e8bce2
 
 ```ts
 interface RefObject<T> {
