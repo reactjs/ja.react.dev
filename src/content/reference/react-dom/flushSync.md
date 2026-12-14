@@ -196,7 +196,11 @@ useEffect(() => {
 }, []);
 ```
 
+<<<<<<< HEAD
 これにより、現在のレンダーを完了させたうえで、更新をフラッシュするための別の同期レンダーをスケジュールできます。
+=======
+This will allow the current render to finish and schedule another synchronous render to flush the updates.
+>>>>>>> 3d9862bce9612a3aefb110d6e1f623e907e8bce2
 
 <Pitfall>
 
