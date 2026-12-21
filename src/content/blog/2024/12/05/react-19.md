@@ -389,7 +389,11 @@ React Server Components をバンドラやフレームワークでサポート�
 
 サーバアクションをサーバコンポーネント内で作成し props としてクライアントコンポーネントに渡すことも、クライアントコンポーネントでインポートして使用することもできます。
 
+<<<<<<< HEAD
 詳細については、[React サーバアクション](/reference/rsc/server-actions)のドキュメントをご覧ください。
+=======
+For more, see the docs for [React Server Actions](/reference/rsc/server-functions).
+>>>>>>> 3d9862bce9612a3aefb110d6e1f623e907e8bce2
 
 ## React 19 の改善点 {/*improvements-in-react-19*/}
 
